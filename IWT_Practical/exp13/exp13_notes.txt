@@ -1,0 +1,15 @@
+EXPERIMENT NO. 13
+AIM: To design a product card layout using margin, padding, border, background, width, height and box-sizing.
+
+CODE FILE(S): index.html
+
+PROCEDURE
+ 1. Open a text editor (VS Code / Notepad) and create the file(s) listed above.
+ 2. Type the code and save with the .html (and .css) extension.
+ 3. Open the file in Google Chrome (double-click or right-click > Open with).
+ 4. Observe the output and take a screenshot.
+
+NOTES: Compare content-box vs border-box in the demo at the bottom of the page.
+
+RESULT: The webpage was created successfully and the required output was observed in the browser.
+CONCLUSION: The objective of Experiment 13 was achieved.

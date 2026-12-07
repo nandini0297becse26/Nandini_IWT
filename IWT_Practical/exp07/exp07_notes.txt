@@ -1,0 +1,15 @@
+EXPERIMENT NO. 7
+AIM: To enhance the registration form with HTML5 validation (required, pattern, min, max, minlength, maxlength, email, etc.).
+
+CODE FILE(S): index.html
+
+PROCEDURE
+ 1. Open a text editor (VS Code / Notepad) and create the file(s) listed above.
+ 2. Type the code and save with the .html (and .css) extension.
+ 3. Open the file in Google Chrome (double-click or right-click > Open with).
+ 4. Observe the output and take a screenshot.
+
+NOTES: Try submitting empty/incorrect values; the browser shows validation messages.
+
+RESULT: The webpage was created successfully and the required output was observed in the browser.
+CONCLUSION: The objective of Experiment 7 was achieved.

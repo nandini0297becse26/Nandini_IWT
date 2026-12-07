@@ -1,0 +1,15 @@
+EXPERIMENT NO. 2
+AIM: To create a basic HTML5 webpage for a personal profile demonstrating document structure, headings, paragraphs, text formatting, comments and hyperlinks.
+
+CODE FILE(S): index.html
+
+PROCEDURE
+ 1. Open a text editor (VS Code / Notepad) and create the file(s) listed above.
+ 2. Type the code and save with the .html (and .css) extension.
+ 3. Open the file in Google Chrome (double-click or right-click > Open with).
+ 4. Observe the output and take a screenshot.
+
+NOTES: Tags: DOCTYPE, html, head, title, h1-h3, p, b/i/u/strong/mark/sub/sup, a, img, hr, comments.
+
+RESULT: The webpage was created successfully and the required output was observed in the browser.
+CONCLUSION: The objective of Experiment 2 was achieved.

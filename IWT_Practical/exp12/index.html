@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Profile - Selectors</title>
+<style>
+  /* Inheritance: children inherit font & colour from body */
+  body { font-family: Verdana, sans-serif; color: #333; }
+
+  /* Element selector */
+  h1 { color: darkblue; }
+  p  { color: gray; }                    /* specificity 0,0,1 */
+
+  /* Class selector */
+  .info { color: green; }                /* 0,1,0 beats element */
+
+  /* ID selector */
+  #name { color: crimson; }              /* 1,0,0 beats class */
+
+  /* Attribute selector */
+  a[href^="https"] { color: purple; }
+  input[type="text"] { border: 2px solid teal; }
+
+  /* Combined selectors */
+  div.card p { font-style: italic; }             /* descendant + class */
+  ul > li { list-style: square; }                /* child */
+  h2, h3 { text-decoration: underline; }         /* grouping */
+  p.info#bio { background: #e8f5e9; }            /* compound: highest specificity of the p rules */
+  p.info { background: #fff9c4; }                /* overridden by p.info#bio */
+</style>
+</head>
+<body>
+  <h1>Student Profile</h1>
+  <div class="card">
+    <img src="photo.svg" alt="Student" width="120">
+    <p id="name" class="info">Name: Student Name</p>
+    <p class="info" id="bio">Bio: B.E. CSE student interested in web development.</p>
+    <p>Plain paragraph (element selector only).</p>
+  </div>
+
+  <h2>Skills</h2>
+  <ul><li>HTML5</li><li>CSS3</li><li>Python</li></ul>
+
+  <h3>Links</h3>
+  <a href="https://www.github.com">GitHub (https)</a> |
+  <a href="page.html">Local page</a>
+
+  <p>Enter nickname: <input type="text" placeholder="nickname"></p>
+</body>
+</html>

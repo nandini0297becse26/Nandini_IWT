@@ -1,0 +1,15 @@
+EXPERIMENT NO. 5
+AIM: To create a college event webpage incorporating images, audio and video using HTML5 elements and attributes.
+
+CODE FILE(S): index.html
+
+PROCEDURE
+ 1. Open a text editor (VS Code / Notepad) and create the file(s) listed above.
+ 2. Type the code and save with the .html (and .css) extension.
+ 3. Open the file in Google Chrome (double-click or right-click > Open with).
+ 4. Observe the output and take a screenshot.
+
+NOTES: Uses img, figure, audio, video, source with controls/poster attributes.
+
+RESULT: The webpage was created successfully and the required output was observed in the browser.
+CONCLUSION: The objective of Experiment 5 was achieved.

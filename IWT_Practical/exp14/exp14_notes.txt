@@ -1,0 +1,15 @@
+EXPERIMENT NO. 14
+AIM: To develop a responsive food menu using CSS Flexbox for alignment, spacing, direction, wrapping and sizing.
+
+CODE FILE(S): index.html
+
+PROCEDURE
+ 1. Open a text editor (VS Code / Notepad) and create the file(s) listed above.
+ 2. Type the code and save with the .html (and .css) extension.
+ 3. Open the file in Google Chrome (double-click or right-click > Open with).
+ 4. Observe the output and take a screenshot.
+
+NOTES: Properties: display:flex, flex-direction, flex-wrap, justify-content, align-items, gap, flex.
+
+RESULT: The webpage was created successfully and the required output was observed in the browser.
+CONCLUSION: The objective of Experiment 14 was achieved.

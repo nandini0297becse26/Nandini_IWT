@@ -1,0 +1,15 @@
+EXPERIMENT NO. 9
+AIM: To create a student portal with a clear navigation menu, structured sections, buttons, forms and feedback messages applying UI/UX principles.
+
+CODE FILE(S): index.html
+
+PROCEDURE
+ 1. Open a text editor (VS Code / Notepad) and create the file(s) listed above.
+ 2. Type the code and save with the .html (and .css) extension.
+ 3. Open the file in Google Chrome (double-click or right-click > Open with).
+ 4. Observe the output and take a screenshot.
+
+NOTES: UX: consistency, visible feedback, clear hierarchy, sticky nav, hover states. Uses small JS for feedback messages.
+
+RESULT: The webpage was created successfully and the required output was observed in the browser.
+CONCLUSION: The objective of Experiment 9 was achieved.

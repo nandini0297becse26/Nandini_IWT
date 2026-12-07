@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration with Validation</title>
+</head>
+<body>
+    <h1>Student Registration (Validated)</h1>
+    <form action="#" method="post">
+        <p><label>Name: <input type="text" name="name" required minlength="3" maxlength="30"
+              pattern="[A-Za-z ]+" title="Letters and spaces only"></label></p>
+
+        <p><label>Email: <input type="email" name="email" required placeholder="you@example.com"></label></p>
+
+        <p><label>Password: <input type="password" name="pwd" required minlength="8"
+              pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+              title="At least 8 chars with upper, lower case and a digit"></label></p>
+
+        <p><label>Mobile: <input type="tel" name="mobile" required pattern="[6-9][0-9]{9}"
+              title="10-digit Indian mobile number"></label></p>
+
+        <p><label>Age: <input type="number" name="age" min="17" max="30" required></label></p>
+
+        <p><label>Date of Birth: <input type="date" name="dob" min="1995-01-01" max="2009-12-31" required></label></p>
+
+        <p><label>Website: <input type="url" name="site"></label></p>
+
+        <p>Gender: <input type="radio" name="g" value="m" required> Male
+                   <input type="radio" name="g" value="f"> Female</p>
+
+        <p><label><input type="checkbox" required> I agree to the terms</label></p>
+
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,38 @@
+EXPERIMENT NO. 1
+AIM: Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+THEORY
+Client-Server Architecture: a network model where a client requests a service and a server responds.
+ - Client   : device/application that sends requests (e.g. Google Chrome)
+ - Server   : computer that stores website data and answers requests
+ - Request  : message from client to server
+ - Response : message from server to client
+
+Working:
+ 1. User enters a URL in the browser.
+ 2. Browser sends an HTTP request to the server.
+ 3. Server processes the request.
+ 4. Server sends back an HTTP response.
+ 5. Browser displays the webpage.
+
+HTTP Request contains : method (GET/POST), URL, headers, data (if any).
+HTTP Response contains: status code, headers, body.
+
+Common status codes: 200 OK | 301 Moved Permanently | 404 Not Found | 500 Internal Server Error
+
+PROCEDURE
+ 1. Open Google Chrome.   2. Go to https://example.com.   3. Press F12 (Developer Tools).
+ 4. Click the Network tab. 5. Reload with Ctrl+R.           6. Observe the list of requests.
+ 7. Click the example.com request. 8. Open Headers.         9. Note Request URL, Method, Status Code.
+10. Open Response tab to view the server's HTML.
+
+OBSERVATIONS
+ Website        : example.com
+ Request Method : GET
+ Request URL    : https://example.com/
+ Status Code    : 200 OK
+ Protocol       : HTTPS
+ Content Type   : text/html
+
+RESULT: Client-Server Architecture studied and HTTP requests/responses observed using Chrome DevTools.
+CONCLUSION: Client-Server architecture enables communication between clients and servers; DevTools helps inspect requests, responses, headers and status codes.

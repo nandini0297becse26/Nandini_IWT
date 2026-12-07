@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- Viewport meta tag: makes layout match device width -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily News Portal</title>
+<style>
+  *{box-sizing:border-box}
+  html{font-size:100%}
+  body{margin:0;font-family:Georgia,serif;font-size:1rem;line-height:1.6;background:#f5f5f5}
+  header{background:#b71c1c;color:#fff;padding:2vh 4vw;min-height:12vh}
+  header h1{margin:0;font-size:2rem}
+  nav{background:#212121}
+  nav a{display:block;color:#fff;padding:0.8em 4vw;text-decoration:none;border-bottom:1px solid #444}
+  .layout{display:block;padding:4vw}
+  article,aside{background:#fff;padding:1.2em;margin-bottom:1.2em;border-radius:6px}
+  article img{width:100%;height:auto}
+  aside{background:#fff3e0}
+  footer{background:#212121;color:#ccc;text-align:center;padding:1.5em}
+
+  /* Tablet: >= 600px */
+  @media (min-width:600px){
+    header h1{font-size:2.6rem}
+    nav{display:flex}
+    nav a{flex:1;text-align:center;border-bottom:0}
+    .layout{display:grid;grid-template-columns:1fr 1fr;gap:1.2em}
+    aside{grid-column:1 / -1}
+  }
+  /* Desktop: >= 992px */
+  @media (min-width:992px){
+    .layout{grid-template-columns:2fr 2fr 1fr;max-width:1200px;margin:auto}
+    aside{grid-column:auto}
+    header h1{font-size:3rem}
+  }
+  /* Print / small phones */
+  @media (max-width:360px){ body{font-size:0.9rem} }
+</style>
+</head>
+<body>
+<header><h1>Daily News</h1><p>Latest stories from around the world</p></header>
+<nav><a href="#">Home</a><a href="#">World</a><a href="#">Sports</a><a href="#">Tech</a></nav>
+<div class="layout">
+  <article><img src="photo.svg" alt="News 1"><h2>City launches new metro line</h2><p>The new line will reduce commute time for thousands of daily travellers.</p></article>
+  <article><img src="photo.svg" alt="News 2"><h2>Students win national hackathon</h2><p>A team of engineering students built a flood-alert app.</p></article>
+  <aside><h3>Trending</h3><ul><li>Weather alert</li><li>Stock markets</li><li>Cricket scores</li></ul></aside>
+</div>
+<footer>&copy; 2026 Daily News</footer>
+</body>
+</html>

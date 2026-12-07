@@ -1,0 +1,15 @@
+EXPERIMENT NO. 11
+AIM: To style a webpage using inline, internal and external CSS demonstrating selectors, colors, units and typography.
+
+CODE FILE(S): index.html + style.css
+
+PROCEDURE
+ 1. Open a text editor (VS Code / Notepad) and create the file(s) listed above.
+ 2. Type the code and save with the .html (and .css) extension.
+ 3. Open the file in Google Chrome (double-click or right-click > Open with).
+ 4. Observe the output and take a screenshot.
+
+NOTES: Inline: style attribute. Internal: <style>. External: <link> to style.css. Keep both files in the same folder.
+
+RESULT: The webpage was created successfully and the required output was observed in the browser.
+CONCLUSION: The objective of Experiment 11 was achieved.

@@ -1,0 +1,15 @@
+EXPERIMENT NO. 8
+AIM: To prepare an online college course webpage using meta tags, favicon, page title, semantic elements, headings and basic SEO practices.
+
+CODE FILE(S): index.html
+
+PROCEDURE
+ 1. Open a text editor (VS Code / Notepad) and create the file(s) listed above.
+ 2. Type the code and save with the .html (and .css) extension.
+ 3. Open the file in Google Chrome (double-click or right-click > Open with).
+ 4. Observe the output and take a screenshot.
+
+NOTES: SEO: unique title, meta description/keywords, one h1, logical heading order, alt text, semantic tags.
+
+RESULT: The webpage was created successfully and the required output was observed in the browser.
+CONCLUSION: The objective of Experiment 8 was achieved.

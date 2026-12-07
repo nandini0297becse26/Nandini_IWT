@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible Student Portal</title>
+<style>
+  body{font-family:Arial,sans-serif;font-size:1.1rem;line-height:1.6;color:#111;background:#fff;margin:0}
+  .skip{position:absolute;left:-999px}
+  .skip:focus{left:10px;top:10px;background:#000;color:#fff;padding:8px;z-index:10}
+  header,main,footer{max-width:800px;margin:auto;padding:12px}
+  nav a{color:#0033a0;margin-right:14px;padding:6px;display:inline-block}
+  a:focus,button:focus,input:focus,select:focus,textarea:focus{outline:3px solid #ff9800;outline-offset:2px}
+  label{display:block;margin-top:12px;font-weight:bold}
+  input,select,textarea{width:100%;max-width:420px;padding:8px;font-size:1rem;border:2px solid #444}
+  button{margin-top:14px;padding:10px 20px;background:#0033a0;color:#fff;border:0;font-size:1rem}
+  fieldset{margin-top:14px;border:2px solid #444}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+  <h1>College Student Portal</h1>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a><a href="#contact">Contact Form</a>
+  </nav>
+</header>
+<main id="main">
+  <section id="about" aria-labelledby="about-h">
+    <h2 id="about-h">About Our College</h2>
+    <img src="photo.svg" alt="Students walking on the college campus" width="300">
+    <p>We aim to make learning accessible to everyone.</p>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Contact Form</h2>
+    <form action="#">
+      <label for="n">Full name (required)</label>
+      <input id="n" name="n" type="text" required aria-required="true" autocomplete="name">
+
+      <label for="e">Email (required)</label>
+      <input id="e" name="e" type="email" required aria-required="true" aria-describedby="e-hint" autocomplete="email">
+      <small id="e-hint">We will never share your email.</small>
+
+      <fieldset>
+        <legend>Preferred contact method</legend>
+        <input type="radio" id="r1" name="m" value="email" checked><label for="r1" style="display:inline">Email</label>
+        <input type="radio" id="r2" name="m" value="phone"><label for="r2" style="display:inline">Phone</label>
+      </fieldset>
+
+      <label for="msg">Message</label>
+      <textarea id="msg" name="msg" rows="4"></textarea>
+      <button type="submit">Send message</button>
+    </form>
+  </section>
+</main>
+<footer><p>&copy; 2026 College. <a href="#main">Back to top</a></p></footer>
+</body>
+</html>

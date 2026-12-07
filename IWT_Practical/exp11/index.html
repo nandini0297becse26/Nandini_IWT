@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Types Demo</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Internal CSS -->
+    <style>
+        h2 { color: darkgreen; font-family: Georgia, serif; font-size: 1.6em; }
+        .note { background-color: #fff3cd; padding: 10px; border-left: 5px solid orange; }
+        #special { color: rgb(200, 30, 90); letter-spacing: 2px; text-transform: uppercase; }
+    </style>
+</head>
+<body>
+    <!-- Inline CSS -->
+    <h1 style="color: navy; text-align: center; text-decoration: underline;">CSS Styling Demo</h1>
+
+    <h2>Internal CSS (heading)</h2>
+    <p>This paragraph is styled by the <b>external</b> stylesheet (style.css).</p>
+    <p class="note">This paragraph uses a class selector from the internal CSS.</p>
+    <p id="special">This uses an ID selector.</p>
+    <p class="units">Units: px, em, rem, % and vw used in style.css.</p>
+</body>
+</html>
